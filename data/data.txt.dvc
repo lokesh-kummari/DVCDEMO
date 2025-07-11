@@ -1,0 +1,5 @@
+outs:
+- md5: de73c453a851b991afcd01a648bcbe76
+  size: 50
+  hash: md5
+  path: data.txt
